@@ -90,6 +90,17 @@ export default defineConfig([
     },
   },
   {
+    files: ['workers/**/*.js'],
+    languageOptions: {
+      ecmaVersion: 'latest',
+      sourceType: 'module',
+      globals: globals.serviceworker,
+    },
+    rules: {
+      'no-console': 'off',
+    },
+  },
+  {
     files: ['src/router.tsx'],
     rules: {
       'react-refresh/only-export-components': 'off',
