@@ -1,44 +1,8 @@
-@font-face {
-    font-family: 'Helvetica Neue';
-    src: url('../fonts/HelveticaNeueRoman.otf') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Helvetica Neue';
-    src: url('../fonts/HelveticaNeueItalic.ttf') format('opentype');
-    font-weight: normal;
-    font-style: italic;
-}
-
-@font-face {
-    font-family: 'Helvetica Neue';
-    src: url('../fonts/HelveticaNeueLight.otf') format('opentype');
-    font-weight: 300;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Helvetica Neue';
-    src: url('../fonts/HelveticaNeueLightItalic.otf') format('opentype');
-    font-weight: 300;
-    font-style: italic;
-}
-
-@font-face {
-    font-family: 'Helvetica Neue';
-    src: url('../fonts/HelveticaNeueBold.otf') format('opentype');
-    font-weight: bold;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Helvetica Neue';
-    src: url('../fonts/HelveticaNeueBoldItalic.otf') format('opentype');
-    font-weight: bold;
-    font-style: italic;
-}
+/*
+ * Helvetica Neue is a commercial font and is not bundled with the app.
+ * The font stack in general.css uses it when it is installed locally (macOS)
+ * and falls back to the system UI font elsewhere.
+ */
 
 @font-face {
     font-family: 'Roboto';

@@ -25,3 +25,6 @@ workers/**/.DS_Store
 *.njsproj
 *.sln
 *.sw?
+
+# Environment
+.env
