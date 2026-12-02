@@ -40,3 +40,22 @@ Worker. See [`workers/tracking/README.md`](workers/tracking/README.md).
 ## Notes
 
 - `src/pages/Storybook` is an internal layout reference page, not dead code.
+
+## Fonts
+
+- Roboto is bundled under its open-source license (Apache 2.0).
+- Helvetica Neue is not bundled: it is used only when installed on the user's
+  system, with the system UI font as the fallback.
+
+## License
+
+Copyright (C) 2024–2026 Farid Sakhizad.
+
+i18nShaman is free software: you can redistribute it and/or modify it under the
+terms of the GNU Affero General Public License, version 3, as published by the
+Free Software Foundation. See [`LICENSE`](LICENSE).
+
+If you run a modified version of i18nShaman as a network service, the AGPL
+requires you to make the source of your modified version available to its users.
+
+For commercial licensing outside the terms of the AGPL, contact the author.
