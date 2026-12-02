@@ -1,0 +1,12 @@
+{
+  // Cloudflare Worker that serves the built frontend as static assets.
+  // Used by both `wrangler deploy` (master) and `wrangler versions upload` (other branches).
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "i18n-shaman-frontend",
+  "compatibility_date": "2026-09-14",
+  "assets": {
+    "directory": "./dist",
+    // React Router: unknown paths return index.html instead of 404.
+    "not_found_handling": "single-page-application"
+  }
+}
